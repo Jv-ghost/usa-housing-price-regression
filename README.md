@@ -335,7 +335,7 @@ usa-housing-price-regression/
 ### 1. Clone o repositório
 
 ```bash
-git clone URL_DO_REPOSITORIO
+git clone https://github.com/Jv-ghost/usa-housing-price-regression.git
 ```
 
 Entre na pasta:
@@ -394,7 +394,7 @@ Análise de Dados | Ciência de Dados | Python | SQL | Machine Learning
 Projeto desenvolvido como parte do meu portfólio profissional, com foco em análise exploratória, modelagem preditiva, avaliação de modelos e interpretação de resultados.
 
 - **GitHub:** [Jv-ghost](https://github.com/Jv-ghost)
-- **LinkedIn:** [João Vitor Duarte de Oliveira](URL_DO_LINKEDIN)
+- **LinkedIn:** [João Vitor Duarte de Oliveira](https://www.linkedin.com/in/joão-vitor-duarte-de-olliveira)
 
 ---
 
