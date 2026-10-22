@@ -100,7 +100,7 @@ Os resíduos apresentam distribuição aproximadamente centrada em zero, comport
 
 ---
 
-### Resíduos x valores previstos 
+### Resíduos x valores previstos
 
 A ausência de um padrão visual sistemático forte nos resíduos reforça a adequação da especificação linear para o conjunto analisado.
 
@@ -394,7 +394,7 @@ Análise de Dados | Ciência de Dados | Python | SQL | Machine Learning
 Projeto desenvolvido como parte do meu portfólio profissional, com foco em análise exploratória, modelagem preditiva, avaliação de modelos e interpretação de resultados.
 
 - **GitHub:** [Jv-ghost](https://github.com/Jv-ghost)
-- **LinkedIn:** [João Vitor Duarte de Oliveira](https://www.linkedin.com/in/joão-vitor-duarte-de-olliveira)
+- **LinkedIn:** [João Vitor de Oliveira](https://www.linkedin.com/in/jvduarteolliveira)
 
 ---
 
